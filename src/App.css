@@ -1,31 +1,78 @@
-.App {
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 320px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ff4d4d;
+  margin-bottom: 15px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.card h1 {
+  font-size: 24px;
+  color: #333333;
+  margin-bottom: 15px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #666666;
+  margin: 8px 0;
+  text-align: left;
+  padding-left: 10px;
+  border-left: 3px solid #e0e0e0;
+}
+
+.card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-seguir {
+  background-color: #ff4d4d;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.btn-seguir:hover {
+  background-color: #e03e3e;
 }
 
-.heart {
-  color: #ff0000;
+.btn-seguindo {
+  background-color: #e4e6eb;
+  color: #4b4f56;
+  border: 1px solid #ccd0d5 !important;
 }
 
-.small {
-  font-size: 0.75rem;
+.btn-seguindo:hover {
+  background-color: #d8dadf;
 }

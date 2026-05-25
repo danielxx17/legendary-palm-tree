@@ -1,27 +1,45 @@
-import './App.css';
+import { useState } from "react";
+import "./App.css";
 
 function App() {
+  const name = "Daniel Pereira";
+  const hobby = "Lutar";
+  const serie = "Breaking bad";
+  const curso = "Desenvolvimento de Sistemas";
+  const cor = "Vermelho";
+
+  const [seguindo, setSeguindo] = useState(false);
+
+  const lidarComSeguir = () => {
+    setSeguindo(!seguindo);
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src="Octocat.png" className="App-logo" alt="logo" />
-        <p>
-          GitHub Codespaces <span className="heart">♥️</span> React
-        </p>
-        <p className="small">
-          Edit <code>src/App.jsx</code> and save to reload.
-        </p>
-        <p>
-          <a
-            className="App-link"
-            href="https://reactjs.org"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Learn React
-          </a>
-        </p>
-      </header>
+    <div className="app">
+      <div className="card">
+        <img
+          src="https://i1.sndcdn.com/artworks-UcemSX9TzYTa10W8-O0zvEg-t500x500.jpg"
+          alt="perfil"
+        />
+
+        <h1>{name}</h1>
+
+        <p>Hobby: {hobby}</p>
+
+        <p>Serie favorita: {serie}</p>
+
+        <p>Curso: {curso}</p>
+
+        <p>Cor favorita: {cor}</p>
+
+        <button 
+          onClick={lidarComSeguir}
+          className={seguindo ? "btn-seguindo" : "btn-seguir"}
+        >
+          {seguindo ? "Seguindo ✓" : "Seguir"}
+        </button>
+
+      </div>
     </div>
   );
 }
